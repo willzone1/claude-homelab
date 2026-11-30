@@ -1,5 +1,5 @@
 {
-  "name": "jmagar-claude-homelab",
+  "name": "homelab-tools",
   "owner": {
     "name": "jmagar"
   },
@@ -7,7 +7,7 @@
     {
       "name": "homelab-core",
       "source": "./",
-      "description": "Core homelab management plugin with Unraid, Plex, Docker, and system health skills"
+      "description": "Comprehensive homelab management skills"
     }
   ]
 }

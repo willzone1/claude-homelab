@@ -1,12 +1,28 @@
 {
   "name": "homelab-core",
   "version": "1.4.0",
-  "description": "Unraid and Plex homelab management skills",
+  "description": "Comprehensive homelab management skills for media, monitoring, and utilities",
   "author": {
     "name": "jmagar"
   },
   "skills": [
-    "./skills/unraid",
-    "./skills/plex"
+    "./skills/bytestash",
+    "./skills/gh-address-comments",
+    "./skills/homelab-health",
+    "./skills/homelab-setup",
+    "./skills/linkding",
+    "./skills/memos",
+    "./skills/notebooklm",
+    "./skills/paperless-ngx",
+    "./skills/plex",
+    "./skills/prowlarr",
+    "./skills/qbittorrent",
+    "./skills/radarr",
+    "./skills/radicale",
+    "./skills/sabnzbd",
+    "./skills/sonarr",
+    "./skills/tailscale",
+    "./skills/tautulli",
+    "./skills/zfs"
   ]
 }

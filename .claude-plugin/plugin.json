@@ -1,21 +1,12 @@
 {
   "name": "homelab-core",
-  "description": "Core homelab agents, commands, and setup/health skills for self-hosted service management. Includes interactive credential setup wizard and unified service health dashboard.",
-  "version": "1.4.1",
+  "version": "1.4.0",
+  "description": "Unraid and Plex homelab management skills",
   "author": {
-    "name": "Jacob Magar",
-    "email": "jmagar@users.noreply.github.com"
+    "name": "jmagar"
   },
-  "repository": "https://github.com/jmagar/claude-homelab",
-  "homepage": "https://github.com/jmagar/claude-homelab",
-  "license": "MIT",
-  "keywords": [
-    "homelab",
-    "agents",
-    "commands",
-    "skills",
-    "orchestration",
-    "setup",
-    "health"
+  "skills": [
+    "./skills/unraid",
+    "./skills/plex"
   ]
 }
